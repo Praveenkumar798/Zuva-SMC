@@ -25,4 +25,4 @@ npm run build
 
 ## Project status
 
-Early-stage interface project. No public deployment is linked from this repository yet.
+Early-stage interface project, deployed with GitHub Pages (see the website link in the repository About section).
